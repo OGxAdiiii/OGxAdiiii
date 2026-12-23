@@ -16,7 +16,8 @@ I enjoy experimenting, breaking things in controlled environments, investigating
 ### 🚀 Explore My Work
 - 🌐 [Personal Portfolio](https://ogxadiiii.github.io/portfolio/)
 - 🛡️ [SentinelLite](https://github.com/OGxAdiiii/SentinelLite)
-- 🧪 [TryHackMe](https://tryhackme.com/p/0xadii.1)
+- 👩🏻‍💻 [TryHackMe](https://tryhackme.com/p/0xadii.1)
+- 👩🏻‍💻[HackTheBox](https://profile.hackthebox.com/profile/019cfbc6-9b02-72f1-a079-3a590138231d)
 
 ### 🤝 Find Me
 - [LinkedIn](https://www.linkedin.com/in/aadityagharat-ag777)
