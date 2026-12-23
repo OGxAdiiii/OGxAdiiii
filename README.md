@@ -21,4 +21,4 @@ I enjoy experimenting, breaking things in controlled environments, investigating
 ### 🤝 Find Me
 - [LinkedIn](https://in.linkedin.com/in/aadityagharat-ag777)
 - [Instagram](https://www.instagram.com/0xadii.1/)
-- [Email](adityaagharat777@gmail.com)
+- [Email](mailto:adityaagharat777@gmail.com)
