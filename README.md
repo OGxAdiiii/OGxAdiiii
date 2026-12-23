@@ -19,6 +19,6 @@ I enjoy experimenting, breaking things in controlled environments, investigating
 - 🧪 [TryHackMe](https://tryhackme.com/p/0xadii.1)
 
 ### 🤝 Find Me
-- [LinkedIn](https://in.linkedin.com/in/aadityagharat-ag777/)
+- [LinkedIn](https://www.linkedin.com/in/aadityagharat-ag777)
 - [Instagram](https://www.instagram.com/0xadii.1/)
 - [Email](mailto:adityaagharat777@gmail.com)
