@@ -1,7 +1,7 @@
 
 # Hey, I'm Adi 👋
 
-### Cybersecurity Learner | Linux | Networking | Blue Team
+### Cybersecurity | Networking | Linux Experiments
 
 I'm an IT student exploring the world of cybersecurity, understanding how systems work, how vulnerabilities happen, and how defenders detect and respond to threats.
 
